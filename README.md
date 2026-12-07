@@ -1,41 +1,47 @@
-# What Makes a Song Popular?
+# Predicting Student Academic Performance Using Machine Learning
 
 ## Introduction
 
-Music has always been a big interest of mine, especially as someone who enjoys singing and creating music. I have always been curious about what makes certain songs more popular than others.
+For my individual project, I want to see if I can predict how well a student does in school using machine learning. I will look at factors such as how much students study, how often they are absent, and whether they have failed classes before.
 
-The purpose of this project is to analyze different musical characteristics and determine whether they have a relationship with song popularity. This project will also explore whether machine learning can be used to predict a song's popularity.
+The goal of this project is to determine which factors have the strongest relationship with a student's final grade and whether machine learning can be used to predict if a student will pass or fail.
 
 ## Research Questions
 
-1. Which musical characteristics have the strongest relationship with song popularity?
-2. Are songs with higher energy and danceability generally more popular?
-3. Which music genres have the highest average popularity?
-4. Can machine learning predict a song's popularity based on its musical characteristics?
+1. Do students who study more tend to get better final grades?
+2. Do students with more absences usually have lower grades?
+3. How much do previous class failures relate to a student's final grade?
+4. Can I use machine learning to predict whether a student will pass or fail?
 
 ## Dataset
 
-This project will use the Spotify Tracks Dataset from Kaggle. The dataset contains information about songs across different music genres.
+This project will use the Student Performance dataset from the UCI Machine Learning Repository.
 
 The following features will be analyzed:
 
-- Popularity
-- Danceability
-- Energy
-- Tempo
-- Loudness
-- Acousticness
-- Valence
-- Duration
-- Genre
+- Study time
+- Absences
+- Previous class failures
+- Final grades
 
 ## Methodology
 
 The dataset will first be cleaned by checking for missing values, duplicate entries, and unnecessary information.
 
-Exploratory data analysis and visualizations will be used to identify patterns between musical characteristics and song popularity.
+Exploratory data analysis and visualizations will be used to identify relationships between study time, absences, previous failures, and final grades.
 
-Machine learning methods such as linear regression and random forest regression will be explored to predict song popularity.
+A Random Forest Classifier will be used to predict whether a student will pass or fail. A final grade of 10 or higher out of 20 will be considered passing.
+
+The dataset will be split into training and testing data. The student's final grade will not be used as an input when training the model.
+
+## Model Evaluation
+
+The performance of the Random Forest Classifier will be evaluated using the following measurements:
+
+- Accuracy
+- Precision
+- Recall
+- F1-score
 
 ## Tools and Libraries
 
@@ -50,22 +56,22 @@ Machine learning methods such as linear regression and random forest regression 
 ## Repository Structure
 
 - code/ - Jupyter Notebook and Python code.
-- datasets/ - Dataset used for the project.
+- datasets/ - Datasets used for the project.
 - visualizations/ - Graphs and visualizations.
 - report/ - Final project report.
 
 ## Expected Results
 
-I expect certain musical characteristics to have a stronger relationship with song popularity than others. However, other factors such as artist recognition, marketing, and social media may also influence popularity.
+I expect students who study more to generally perform better in school. I also expect students with more absences and previous class failures to have lower final grades.
 
 ## Future Work
 
-Future research could explore how social media trends, artist recognition, and changes in music preferences influence song popularity.
+Future research could explore additional factors that may affect student academic performance and compare different machine learning models.
 
 ## References
 
-Spotify Tracks Dataset:
-https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset
+UCI Machine Learning Repository - Student Performance Dataset:
+https://archive.ics.uci.edu/dataset/320/student+performance
 
 ## Project Status
 
