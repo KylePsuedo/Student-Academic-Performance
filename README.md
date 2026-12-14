@@ -64,6 +64,14 @@ The performance of the Random Forest Classifier will be evaluated using the foll
 
 I expect students who study more to generally perform better in school. I also expect students with more absences and previous class failures to have lower final grades.
 
+## Actual Results
+
+Students who spent more time studying generally had slightly higher final grades. However, the relationship was weaker than I originally expected.
+
+Absences showed almost no linear relationship with final grades, which was different from what I expected. Previous class failures had the strongest relationship with lower final grades.
+
+The Random Forest Classifier achieved an accuracy of 64.56%, compared to a baseline accuracy of 67.09%. This showed that the three factors alone were not enough to reliably predict whether a student would pass or fail.
+
 ## Future Work
 
 Future research could explore additional factors that may affect student academic performance and compare different machine learning models.
@@ -75,4 +83,4 @@ https://archive.ics.uci.edu/dataset/320/student+performance
 
 ## Project Status
 
-Currently in development.
+Completed. All code, datasets, visualizations, and final project reports have been uploaded.
